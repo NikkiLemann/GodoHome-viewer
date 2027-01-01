@@ -61,6 +61,10 @@ jobs:
           ./godot --headless --path . --export-release "Web" build/index.html
           test -f build/index.wasm # the export command does not always fail when the export fails
 
+      # Files the page downloads while it runs, so they are not part of the export.
+      - name: Add the test model
+        run: cp web/* build/
+
       - uses: actions/configure-pages@v6
 
       - uses: actions/upload-pages-artifact@v5

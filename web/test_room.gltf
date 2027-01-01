@@ -1,0 +1,36 @@
+{
+  "asset": {"version": "2.0", "generator": "GodoHome T04 experiment"},
+  "scene": 0,
+  "scenes": [{"name": "Fictional test room", "nodes": [0, 1, 2, 3, 4, 5]}],
+  "nodes": [
+    {"name": "Front wall left", "mesh": 0, "scale": [1.55, 2.5, 0.1], "translation": [-1.225, 1.25, 0.05]},
+    {"name": "Front wall right", "mesh": 0, "scale": [1.55, 2.5, 0.1], "translation": [1.225, 1.25, 0.05]},
+    {"name": "Above door", "mesh": 0, "scale": [0.9, 0.4, 0.1], "translation": [0, 2.3, 0.05]},
+    {"name": "Back wall", "mesh": 1, "scale": [4, 2.5, 0.1], "translation": [0, 1.25, -3.05]},
+    {"name": "Left wall", "mesh": 2, "scale": [0.1, 2.5, 3.2], "translation": [-2.05, 1.25, -1.5]},
+    {"name": "Right wall", "mesh": 3, "scale": [0.1, 2.5, 3.2], "translation": [2.05, 1.25, -1.5]}
+  ],
+  "meshes": [
+    {"name": "Orange cube", "primitives": [{"attributes": {"POSITION": 0, "NORMAL": 1}, "indices": 2, "material": 0}]},
+    {"name": "Blue cube", "primitives": [{"attributes": {"POSITION": 0, "NORMAL": 1}, "indices": 2, "material": 1}]},
+    {"name": "Green cube", "primitives": [{"attributes": {"POSITION": 0, "NORMAL": 1}, "indices": 2, "material": 2}]},
+    {"name": "Purple cube", "primitives": [{"attributes": {"POSITION": 0, "NORMAL": 1}, "indices": 2, "material": 3}]}
+  ],
+  "materials": [
+    {"name": "Orange", "alphaMode": "BLEND", "pbrMetallicRoughness": {"baseColorFactor": [0.95, 0.55, 0.15, 0.6], "metallicFactor": 0, "roughnessFactor": 1}},
+    {"name": "Blue", "alphaMode": "BLEND", "pbrMetallicRoughness": {"baseColorFactor": [0.2, 0.45, 0.9, 0.6], "metallicFactor": 0, "roughnessFactor": 1}},
+    {"name": "Green", "alphaMode": "BLEND", "pbrMetallicRoughness": {"baseColorFactor": [0.25, 0.7, 0.35, 0.6], "metallicFactor": 0, "roughnessFactor": 1}},
+    {"name": "Purple", "alphaMode": "BLEND", "pbrMetallicRoughness": {"baseColorFactor": [0.6, 0.35, 0.8, 0.6], "metallicFactor": 0, "roughnessFactor": 1}}
+  ],
+  "accessors": [
+    {"bufferView": 0, "componentType": 5126, "count": 24, "type": "VEC3", "min": [-0.5, -0.5, -0.5], "max": [0.5, 0.5, 0.5]},
+    {"bufferView": 1, "componentType": 5126, "count": 24, "type": "VEC3"},
+    {"bufferView": 2, "componentType": 5123, "count": 36, "type": "SCALAR"}
+  ],
+  "bufferViews": [
+    {"buffer": 0, "byteOffset": 0, "byteLength": 288, "target": 34962},
+    {"buffer": 0, "byteOffset": 288, "byteLength": 288, "target": 34962},
+    {"buffer": 0, "byteOffset": 576, "byteLength": 72, "target": 34963}
+  ],
+  "buffers": [{"byteLength": 648, "uri": "data:application/octet-stream;base64,AAAAPwAAAL8AAAC/AAAAPwAAAD8AAAC/AAAAPwAAAD8AAAA/AAAAPwAAAL8AAAA/AAAAvwAAAL8AAAC/AAAAvwAAAL8AAAA/AAAAvwAAAD8AAAA/AAAAvwAAAD8AAAC/AAAAvwAAAD8AAAC/AAAAvwAAAD8AAAA/AAAAPwAAAD8AAAA/AAAAPwAAAD8AAAC/AAAAvwAAAL8AAAC/AAAAPwAAAL8AAAC/AAAAPwAAAL8AAAA/AAAAvwAAAL8AAAA/AAAAvwAAAL8AAAA/AAAAPwAAAL8AAAA/AAAAPwAAAD8AAAA/AAAAvwAAAD8AAAA/AAAAvwAAAL8AAAC/AAAAvwAAAD8AAAC/AAAAPwAAAD8AAAC/AAAAPwAAAL8AAAC/AACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAACAvwAAAAAAAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgD8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAgL8AAAAAAAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIA/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAAAAAAAAAAAAIC/AAABAAIAAAACAAMABAAFAAYABAAGAAcACAAJAAoACAAKAAsADAANAA4ADAAOAA8AEAARABIAEAASABMAFAAVABYAFAAWABcA"}]
+}
