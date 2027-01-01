@@ -1,13 +1,23 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=6 format=3]
 
 [ext_resource type="Script" path="res://main.gd" id="1_main"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_box"]
-albedo_color = Color(0.95, 0.55, 0.15, 1)
+transparency = 1
+albedo_color = Color(0.95, 0.55, 0.15, 0.5)
 
 [sub_resource type="BoxMesh" id="BoxMesh_box"]
 material = SubResource("StandardMaterial3D_box")
 size = Vector3(1, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_reticle"]
+shading_mode = 0
+albedo_color = Color(0.2, 0.9, 0.4, 1)
+
+[sub_resource type="TorusMesh" id="TorusMesh_reticle"]
+material = SubResource("StandardMaterial3D_reticle")
+inner_radius = 0.08
+outer_radius = 0.1
 
 [node name="Main" type="Node3D"]
 script = ExtResource("1_main")
@@ -21,8 +31,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -2)
 mesh = SubResource("BoxMesh_box")
 
+[node name="Reticle" type="MeshInstance3D" parent="."]
+visible = false
+mesh = SubResource("TorusMesh_reticle")
+
 [node name="Sun" type="DirectionalLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 0.643, -0.766, 0, 0.766, 0.643, 0, 3, 0)
+transform = Transform3D(1, 0, 0, 0, 0.643, 0.766, 0, -0.766, 0.643, 0, 3, 0)
 
 [node name="UI" type="CanvasLayer" parent="."]
 

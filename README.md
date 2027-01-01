@@ -6,9 +6,10 @@ A web viewer for [GodoHome](https://github.com/NikkiLemann/GodoHome) projects on
 
 ## What the experiment checks
 
-- **Android (Chrome):** augmented reality through WebXR. A 1 m box is placed in the room and should stay in place while you walk around it.
+- **Android (Chrome):** augmented reality through WebXR. Point at a surface until a green ring appears, then tap to place a 1 m box. It should stay in place while you walk around it.
 - **iPhone (Safari):** a virtual view without AR. The phone's orientation turns the camera.
-- Hit-testing (pointing at a real surface) and loading a glTF file at runtime.
+- Hit-testing (pointing at a real surface). Godot does not expose it, so [webxr_hit_test.js](webxr_hit_test.js) does it in the browser.
+- Loading a glTF file at runtime.
 
 The task description is [T04 in the GodoHome repository](https://github.com/NikkiLemann/GodoHome/blob/main/tasks/T04-experiment-mobile-web.md). The findings will be in the report `docs/experiments/mobile-web.md` in the GodoHome repository, linked here when it exists.
 
