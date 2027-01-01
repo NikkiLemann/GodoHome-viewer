@@ -100,6 +100,9 @@ func _load_model() -> void:
 	var url: String = JavaScriptBridge.eval(
 			"new URL('%s', document.baseURI).href" % MODEL_FILE, true)
 	var request := HTTPRequest.new()
+	# The browser already unpacks compressed responses. Without this, Godot tries
+	# to unpack them again and fails on servers that compress, like GitHub Pages.
+	request.accept_gzip = false
 	add_child(request)
 	var error := request.request(url)
 	if error != OK:
